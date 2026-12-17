@@ -1,0 +1,129 @@
+.output-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #0f0f23;
+  overflow-y: auto;
+}
+
+.panel-header {
+  padding: 10px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6b7280;
+  border-bottom: 1px solid #1e1e3a;
+  background: #0d0d20;
+  flex-shrink: 0;
+}
+
+.empty-msg {
+  color: #4b5563;
+  font-size: 12px;
+  padding: 20px 14px;
+  text-align: center;
+  font-style: italic;
+}
+
+.error-block {
+  margin: 10px;
+  padding: 10px 14px;
+  background: #2d1515;
+  border: 1px solid #7f1d1d;
+  border-radius: 8px;
+}
+
+.error-block.warning {
+  background: #2d2510;
+  border-color: #92400e;
+}
+
+.error-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #f87171;
+  margin-bottom: 6px;
+}
+
+.error-block.warning .error-title {
+  color: #fbbf24;
+}
+
+.error-body {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 11px;
+  color: #fca5a5;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.error-block.warning .error-body {
+  color: #fde68a;
+}
+
+.stdout-block {
+  margin: 10px;
+}
+
+.stderr-block {
+  margin: 0 10px 10px 10px;
+}
+
+.output-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.stdout-content {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  color: #d1fae5;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+  background: #0a1a0a;
+  border: 1px solid #064e3b;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.stderr-content {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 11px;
+  color: #fca5a5;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+  background: #1a0a0a;
+  border: 1px solid #450a0a;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+
+.error-block.hint {
+  background: #142838;
+  border-color: #0284c7;
+}
+
+.error-block.hint .error-title {
+  color: #38bdf8;
+}
+
+.error-block.hint .error-body {
+  color: #bae6fd;
+  line-height: 1.5;
+}
+
+.error-block.hint code {
+  background: #0c4a6e;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-family: monospace;
+}

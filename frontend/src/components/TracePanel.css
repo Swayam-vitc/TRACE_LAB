@@ -1,0 +1,116 @@
+.trace-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #0f0f23;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6b7280;
+  border-bottom: 1px solid #1e1e3a;
+  background: #0d0d20;
+  flex-shrink: 0;
+}
+
+.badge {
+  background: #374151;
+  color: #9ca3af;
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 10px;
+}
+
+.empty-msg {
+  color: #4b5563;
+  font-size: 12px;
+  padding: 20px 14px;
+  text-align: center;
+  font-style: italic;
+}
+
+.trace-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.trace-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-left: 2px solid transparent;
+  transition: background 0.1s;
+}
+
+.trace-row:hover {
+  background: #131330;
+}
+
+.trace-row.active {
+  background: #0d1a3a;
+  border-left-color: #3b82f6;
+}
+
+.trace-step-num {
+  font-size: 10px;
+  color: #374151;
+  min-width: 24px;
+  text-align: right;
+  font-family: monospace;
+  margin-top: 1px;
+}
+
+.trace-icon {
+  font-size: 12px;
+  min-width: 14px;
+  font-family: monospace;
+  margin-top: 1px;
+}
+
+.trace-content {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.trace-line {
+  background: #1e1e3a;
+  color: #60a5fa;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-size: 10px;
+}
+
+.trace-desc {
+  color: #9ca3af;
+}
+
+.trace-row.active .trace-desc {
+  color: #e5e7eb;
+}
+
+.trace-output {
+  color: #86efac;
+  font-family: monospace;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.trace-error {
+  color: #f87171;
+  font-size: 10px;
+}
+

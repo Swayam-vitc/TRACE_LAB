@@ -1,0 +1,73 @@
+.callstack-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #0f0f23;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6b7280;
+  border-bottom: 1px solid #1e1e3a;
+  background: #0d0d20;
+}
+
+.badge {
+  background: #3b82f6;
+  color: #fff;
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 10px;
+}
+
+.empty-msg {
+  color: #4b5563;
+  font-size: 12px;
+  padding: 20px 14px;
+  text-align: center;
+  font-style: italic;
+}
+
+.frame-list {
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.frame-row {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #1e1e3a;
+  margin-bottom: 4px;
+  background: #131330;
+}
+
+.frame-row.active {
+  border-color: #3b82f6;
+  background: #131340;
+}
+
+.frame-fn {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f59e0b;
+  margin-bottom: 2px;
+}
+
+.frame-row.active .frame-fn {
+  color: #60a5fa;
+}
+
+.frame-loc {
+  font-size: 10px;
+  color: #6b7280;
+  font-family: monospace;
+}
+

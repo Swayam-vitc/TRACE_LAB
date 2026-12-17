@@ -1,0 +1,18 @@
+# Dependencies & virtualenvs
+node_modules/
+backend/.venv/
+.venv/
+venv/
+
+# Build outputs
+frontend/dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo

@@ -1,0 +1,67 @@
+.step-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  background: #0d0d20;
+  border-top: 1px solid #1e1e3a;
+  flex-shrink: 0;
+}
+
+.step-info {
+  font-size: 12px;
+  color: #6b7280;
+  min-width: 100px;
+  font-family: monospace;
+}
+
+.step-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.ctrl-btn {
+  padding: 5px 10px;
+  border: 1px solid #252547;
+  border-radius: 5px;
+  background: #131330;
+  color: #9ca3af;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+  min-width: 32px;
+}
+
+.ctrl-btn:hover:not(:disabled) {
+  background: #252547;
+  color: #e5e7eb;
+  border-color: #3b82f6;
+}
+
+.ctrl-btn.play-btn {
+  background: #1a3a6a;
+  color: #60a5fa;
+  border-color: #1e40af;
+}
+
+.ctrl-btn.play-btn:hover:not(:disabled) {
+  background: #1e40af;
+  color: #fff;
+}
+
+.ctrl-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.step-slider {
+  flex: 1;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.step-slider:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+

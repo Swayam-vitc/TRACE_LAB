@@ -1,0 +1,43 @@
+.language-selector {
+  display: flex;
+  gap: 4px;
+  background: #1a1a2e;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  letter-spacing: 0.3px;
+}
+
+.lang-btn:hover:not(:disabled) {
+  background: #252547;
+  color: #e5e7eb;
+}
+
+.lang-btn.active {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.lang-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lang-icon {
+  font-size: 15px;
+}
+
